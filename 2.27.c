@@ -2,7 +2,7 @@
 
 int uadd_ok(unsigned x, unsigned y)
 {
-    return x + y > x;
+    return x + y >= x;
 }
 
 int main(void)
